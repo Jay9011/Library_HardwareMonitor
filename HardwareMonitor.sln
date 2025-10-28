@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HardwareMonitor", "HardwareMonitor\HardwareMonitor.csproj", "{133C2012-2038-4FEF-81D9-CBEA028B37A5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HardwareMonitorTest", "HardwareMonitorTest\HardwareMonitorTest.csproj", "{CA5F6FE5-2994-4693-BC5A-2E385755916D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{133C2012-2038-4FEF-81D9-CBEA028B37A5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{133C2012-2038-4FEF-81D9-CBEA028B37A5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{133C2012-2038-4FEF-81D9-CBEA028B37A5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{133C2012-2038-4FEF-81D9-CBEA028B37A5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CA5F6FE5-2994-4693-BC5A-2E385755916D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CA5F6FE5-2994-4693-BC5A-2E385755916D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CA5F6FE5-2994-4693-BC5A-2E385755916D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CA5F6FE5-2994-4693-BC5A-2E385755916D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DBDD1B1A-58F8-4253-AB79-050B1A215D5D}
+	EndGlobalSection
+EndGlobal
